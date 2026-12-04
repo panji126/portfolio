@@ -51,7 +51,7 @@ const certificatesData = [
   { id: "c4", title: "Harapan 1 - FUSE 2025 (Politeknik Manufaktur Bandung)", sub: "Lomba Programmable Logic Controller Perguruan Tinggi", src: "/certificates/certificate-fuse.jpg" },
   { id: "c5", title: "Third Honorable Mention - ERIC UNJ 2025", sub: "Electronics and Robotics Innovation Competition - PLC Industrial", src: "/certificates/certificate-eric-unj.jpg" },
   { id: "c6", title: "Juara 1 - LKS Industrial Control Kabupaten Tangerang 2023", sub: "Lomba Kompetensi Siswa SMK Tingkat Kabupaten", src: "/certificates/certificate-lks-tangerang.jpg" },
-  { id: "c7", title: "Juara 1 - Competitor Vol. 2 (2026)", sub: "Kompetisi yang diselenggarakan HMTE Universitas Muhammadiyah Tangerang", src: "/certificates/sertif competitor.jpg" },
+  { id: "c7", title: "Juara 1 - Competitor Vol. 2 (2026)", sub: "PLC Competition Universitas Muhammadiyah Tangerang", src: "/certificates/sertif competitor.jpg" },
   { id: "c8", title: "Juara 2 - PETIR #10 (2026)", sub: "Lomba Programmable Logic Controller - Universitas Pendidikan Ganesha", src: "/certificates/sertif petir.jpg" },
   { id: "c9", title: "Juara 1 - Elektro Expo 2026", sub: "Lomba PLC & SCADA Tingkat Perguruan Tinggi - Politeknik Negeri Semarang", src: "/certificates/sertif elxpo polines.jpg" },
   { id: "c10", title: "Juara 2 - Electrical Skill Competition (ESC) Vol. 2", sub: "Cabang PLC Tingkat Nasional - Politeknik Negeri Madiun", src: "/certificates/sertif esc pnm vol.2.jpg" },
